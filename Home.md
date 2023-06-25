@@ -1,6 +1,9 @@
+# Table of Contents
+1. [My Topic Title](#Heading-one)
+2. [My topic subtitle](#Heading-two)
+3. [My topic subtitle](#Heading-three)
 
 # Heading one
-
 Here is my text.
 
 | col1 | col2 | col3 | col4 |
